@@ -34,7 +34,7 @@ interface and an interactive GUI, keeping a CSV history of your sessions.
 ## Requirements
 
 - Python 3 with `pip` available.
-- Libraries: `cython`, `streamlit`, `eval7`, `numpy`, `plotly`.
+- Libraries: `cython`, `streamlit`, `eval7`, `numpy`, `pandas`, `plotly`.
 
 ### Install Python and pip
 
@@ -57,8 +57,11 @@ interface and an interactive GUI, keeping a CSV history of your sessions.
 After Python and pip are available, install the required packages:
 
 ```bash
-pip install cython streamlit eval7 numpy plotly
+pip install cython streamlit eval7 numpy pandas plotly
 ```
+
+The Streamlit GUI imports `pandas` directly in `app.py`, so that package is
+required for the GUI even when the command-line helper does not need it.
 
 `pip` may be named `pip3` on some systems. Use whichever is available.
 

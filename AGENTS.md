@@ -39,7 +39,7 @@ No separate general-purpose ML model trainer or data-index implementation belong
 
 ## Dependencies and testing
 
-The README lists Python 3 and `cython`, `streamlit`, `eval7`, `numpy`, `plotly`. The current UI also imports **pandas**; check installation prerequisites before claiming the Streamlit app is runnable in a clean environment. Do not introduce a new mandatory CUDA/YOLO/LLM runtime merely for a Monte Carlo calculator.
+The README lists Python 3 and `cython`, `streamlit`, `eval7`, `numpy`, **`pandas`**, `plotly`. The UI imports `pandas` directly and requires it for a clean Streamlit installation; check actual optional CLI dependencies separately. Do not introduce a new mandatory CUDA/YOLO/LLM runtime merely for a Monte Carlo calculator.
 
 Documented manual entrypoints:
 
